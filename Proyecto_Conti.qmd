@@ -1,0 +1,81 @@
+---
+title: ""
+format:
+  html: default
+  pdf: 
+    include-in-header:
+      text: |
+        \usepackage{graphicx}
+        \usepackage{float}
+        \usepackage{pdflscape}
+        \usepackage{longtable}
+        \usepackage{booktabs}
+        \usepackage{array}
+        \usepackage{xcolor}
+self-contained: true
+editor: visual
+lang: es
+execute:
+  echo: false
+  warning: false
+  message: false
+---
+
+::: {.content-visible when-format="pdf"}
+
+\begin{titlepage}
+\thispagestyle{empty}
+
+\begin{center}
+
+\vspace{1.1cm}
+
+\textbf{Universidad de Costa Rica}
+
+\vspace{0.5cm}
+
+\textbf{Escuela de Matemática}
+
+\textbf{Departamento de Matemática y Ciencias Actuariales}
+
+\vspace{0.8cm}
+
+\vspace{2.2cm}
+
+\begin{minipage}{0.88\textwidth}
+\centering
+{\Large\bfseries
+Proyecto Contingencias de Vida 1
+\par}
+\end{minipage}
+
+\vspace{1.8cm}
+
+\textbf{Integrantes}
+
+\vspace{0.2cm}
+
+\textbf{Sebastián Miranda Ramírez C4H274}
+
+\textbf{Benjamín Gutiérrez Padua C4F813}
+
+\textbf{Kevin David Calderón Martínez C4D511}
+
+\textbf{Gabriel de Jesús Chaves Esquivel C4E273}
+
+\vspace{0.5cm}
+
+\textbf{Profesora}
+
+\vspace{0.3cm}
+
+\textbf{Eny Vargas}
+
+\vfill
+
+\textbf{2026}
+
+\end{center}
+
+\end{titlepage}
+:::
